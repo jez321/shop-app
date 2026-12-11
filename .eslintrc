@@ -1,5 +1,5 @@
 {
-  "parser": "babel-eslint",
+  "parser": "@babel/eslint-parser",
   "extends": [
     "airbnb",
     "airbnb/hooks",
@@ -11,6 +11,7 @@
       "always"
     ],
     "react/jsx-props-no-spreading": [
+      2,
       {
         "html": "ignore"
       }
